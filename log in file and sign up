@@ -1,0 +1,20 @@
+while True:
+    print("Hello this is a test for username and password please comply")
+    print("Do you want to sign in or log in")
+    user_input = input("You: ").lower()
+
+    if user_input in ["sign" or "sign in" or "sign up" or "sign up" or "signin"]:
+        sign_username = input("Enter your new username: ")
+        sign_password = input("Enter your new password: ")
+        print("Welcome " + sign_username)
+        print("Welcome your sign in is complete.")
+
+    elif user_input in ["log in" or "log" or "login"]:
+        login_username = input("Enter your username: ")
+        login_username = input("Enter your password: ")
+        if login_username == sign_username:
+            print("Welcome back" + login_username)
+        else:
+            print("Login failed")
+    else:
+        print("Sign up failed")
